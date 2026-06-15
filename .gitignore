@@ -1,0 +1,12 @@
+# Ignorar el entorno virtual de Python
+venv/
+.venv/
+env/
+
+# Ignorar archivos temporales de Python y caché
+__pycache__/
+*.pyc
+
+# Ignorar carpetas locales de ChromaDB (si se crearon en la raíz)
+.chroma/
+chroma_db/
